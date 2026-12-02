@@ -1,0 +1,43 @@
+{
+  "enabled": true,
+  "method_version": "need-guide-example-contact-v1",
+  "focus_services": [
+    "gasfiteria",
+    "reparacion_pc_notebook",
+    "fletes_mudanzas",
+    "electricidad"
+  ],
+  "min_interval_hours": 4,
+  "repeat_after_days": 7,
+  "minimum_comparable_posts": 6,
+  "minimum_summed_reach": 200,
+  "briefs": {
+    "gasfiteria": {
+      "name": "Gasfitería",
+      "headline": "¿Buscas contactos\nde gasfitería?",
+      "detail": "Describe lo que observas.\nPor ejemplo: la llave gotea.",
+      "example": "Busco contactos de gasfitería.\nMi comuna es…",
+      "need_image": "assets/editorial/gasfiteria_feed_v1.jpg",
+      "need_image_sha256": "29b1b3e4fcfc9e9580f97e40a4e153a3420ebaf0a08fddc25399370bf853dd38"
+    },
+    "reparacion_pc_notebook": {
+      "name": "Soporte de notebook",
+      "headline": "¿Tu notebook\nnecesita soporte?",
+      "detail": "Indica marca y modelo.\nDescribe qué ocurre.",
+      "example": "Busco soporte de notebook.\nMi comuna es…"
+    },
+    "fletes_mudanzas": {
+      "name": "Fletes y mudanzas",
+      "headline": "¿Te cambias\nde casa?",
+      "detail": "Indica origen y destino.\nCuenta qué necesitas trasladar.",
+      "example": "Busco contactos de mudanzas.\nMi comuna de origen es…"
+    },
+    "electricidad": {
+      "name": "Electricidad",
+      "headline": "¿Buscas un\nelectricista?",
+      "detail": "Describe lo que necesitas.\nNo manipules instalaciones.",
+      "example": "Busco contactos de electricidad.\nMi comuna es…"
+    }
+  },
+  "public_base_url": "https://conectaproia.cl/campanas"
+}

@@ -1,0 +1,10 @@
+﻿[Unit]
+Description=Daily acquisition report at 21:00 Chile time
+
+[Timer]
+OnCalendar=*-*-* 21:00:00 America/Santiago
+Persistent=true
+Unit=conectapro-acquisition-audit.service
+
+[Install]
+WantedBy=timers.target

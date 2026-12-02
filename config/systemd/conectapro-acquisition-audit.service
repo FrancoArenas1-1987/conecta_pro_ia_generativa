@@ -1,0 +1,10 @@
+﻿[Unit]
+Description=Read-only acquisition audit and daily report email
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/conecta-pro-ia-generativa
+ExecStart=/bin/bash /opt/conecta-pro-ia-generativa/scripts/run_acquisition_audit.sh
+TimeoutStartSec=300

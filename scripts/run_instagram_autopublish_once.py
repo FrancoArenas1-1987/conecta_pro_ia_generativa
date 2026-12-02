@@ -21,6 +21,7 @@ from conecta_video_ai.campaign_queue import (
     CampaignSelectionError, mark_image_slot_completed, run_campaign_slot, safe_error,
 )
 from conecta_video_ai.publish_schedule import publish_window_status
+from conecta_video_ai.editorial_method import load_method, run_editorial_slot
 from conecta_video_ai.pipelines import StudioService
 from conecta_video_ai.settings import load_settings
 
@@ -318,8 +319,19 @@ def main() -> None:
             service.instagram_engine.sync_asset_catalog()
             result = None
             # Campaigns share the same timer, lock, interval and antispam guards.
-            # Explicit category/objective invocations keep their original intent.
-            if not args.category and not args.objective:
+            # The active editorial plan owns selection; legacy explicit invocations remain available when disabled.
+            editorial_active = load_method()["enabled"]
+            if editorial_active:
+                if args.category or args.objective:
+                    raise ValueError("The editorial plan owns service selection; revise its configuration for explicit campaigns")
+                result = run_editorial_slot(service)
+                entry["editorial_method"] = (result.get("draft") or {}).get("editorial")
+                if result.get("skipped"):
+                    entry.update(ok=True, skipped=True, reason=result["reason"])
+                    _append_log(log_path, entry)
+                    print(json.dumps({"ok": True, "skipped": True, "reason": result["reason"]}))
+                    return
+            elif not args.category and not args.objective:
                 try:
                     result = run_campaign_slot(service)
                 except CampaignSelectionError as exc:

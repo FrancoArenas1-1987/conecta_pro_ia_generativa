@@ -635,6 +635,10 @@ def main() -> None:
 
     os.chdir(PROJECT_ROOT)
     if args.publish:
+        from conecta_video_ai.editorial_method import load_method
+        if load_method()["enabled"]:
+            print(json.dumps({"ok": True, "skipped": True, "reason": "editorial_method_owns_carousel_sequence"}))
+            return
         settings = load_settings()
         schedule_status = publish_window_status(
             enabled=bool(settings.instagram_publish_time_window_enabled),

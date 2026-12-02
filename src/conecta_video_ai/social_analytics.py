@@ -74,7 +74,7 @@ def publication_index(root):
     for path in sorted((root/"instagram/drafts").glob("*/draft.json")):
         try:d=json.loads(path.read_text(encoding="utf-8-sig"))
         except (OSError,ValueError):continue
-        meta={k:d.get(k) for k in ["draft_id","campaign_id","objective","category_label","caption","tracking_code"]}
+        meta={k:d.get(k) for k in ["draft_id","campaign_id","objective","category_label","caption","tracking_code","editorial"]}
         meta["category_id"]=canonical(str(d.get("asset_category_id") or d.get("category_id") or ""))
         if d.get("caption"):by_caption[hashlib.sha256(d["caption"].strip().encode()).hexdigest()]=meta
         add("instagram",d.get("post_id"),meta);add("instagram",d.get("story_id"),meta)

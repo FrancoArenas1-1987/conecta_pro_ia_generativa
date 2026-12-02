@@ -150,6 +150,7 @@ def runner(monkeypatch, tmp_path):
     service=SimpleNamespace(settings=settings,instagram_engine=engine,_instagram_publish_media_mode=lambda:'image_only')
     monkeypatch.setattr(module,'synchronize_registry',lambda _: {'status':'available'})
     monkeypatch.setattr(module,'load_settings',lambda:settings)
+    monkeypatch.setattr(module,'load_method',lambda:{'enabled':False})
     monkeypatch.setattr(module,'StudioService',lambda _:service)
     monkeypatch.setattr(module,'publish_window_status',lambda **kw:{'allowed':True})
     monkeypatch.setattr(module,'_active_antispam_cooldown_until',lambda _:None)

@@ -1,0 +1,171 @@
+{
+  "enabled": true,
+  "timezone": "America/Santiago",
+  "sender": "conecta.pro.ia.2025@gmail.com",
+  "recipient": "franco.arenas1@gmail.com",
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "secret_file": "/run/reporting/gmail.json",
+  "website": "https://conectaproia.cl",
+  "expected_whatsapp": "56983434503",
+  "health_url": "https://api.conectaproia.cl/health",
+  "maximum_profile_media_checks": 4,
+  "review_reminders": [
+    {
+      "id": "editorial_operational_review_20261209",
+      "due_date": "2026-12-09",
+      "title": "Revisar funcionamiento de la primera semana",
+      "instructions": "Confirmar publicaciones reales, orden de etapas, acceso a WhatsApp y captura de referencias. Revisar bloqueos o errores. No declarar ganadores con una muestra pequeña."
+    },
+    {
+      "id": "editorial_weekly_review_20261216",
+      "due_date": "2026-12-16",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20261223",
+      "due_date": "2026-12-23",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_results_review_20261230",
+      "due_date": "2026-12-30",
+      "title": "Analizar resultados del método editorial",
+      "instructions": "Comparar alcance, visitas, consultas atribuibles y contactos útiles con edades similares, separando servicio, red y formato. Comprobar tamaño de muestra. Proponer una sola mejora medible, sin aumentar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270106",
+      "due_date": "2027-01-06",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270113",
+      "due_date": "2027-01-13",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270120",
+      "due_date": "2027-01-20",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_results_review_20270127",
+      "due_date": "2027-01-27",
+      "title": "Evaluar alcance y conversión de las últimas cuatro semanas",
+      "instructions": "Comparar alcance, visitas, consultas atribuibles y contactos útiles con el período anterior y edades similares, separando servicio, red y formato. Comprobar tamaño de muestra y proponer una sola mejora medible."
+    },
+    {
+      "id": "editorial_weekly_review_20270203",
+      "due_date": "2027-02-03",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270210",
+      "due_date": "2027-02-10",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270217",
+      "due_date": "2027-02-17",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_results_review_20270224",
+      "due_date": "2027-02-24",
+      "title": "Evaluar alcance y conversión de las últimas cuatro semanas",
+      "instructions": "Comparar alcance, visitas, consultas atribuibles y contactos útiles con el período anterior y edades similares, separando servicio, red y formato. Comprobar tamaño de muestra y proponer una sola mejora medible."
+    },
+    {
+      "id": "editorial_weekly_review_20270303",
+      "due_date": "2027-03-03",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270310",
+      "due_date": "2027-03-10",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270317",
+      "due_date": "2027-03-17",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_results_review_20270324",
+      "due_date": "2027-03-24",
+      "title": "Evaluar alcance y conversión de las últimas cuatro semanas",
+      "instructions": "Comparar alcance, visitas, consultas atribuibles y contactos útiles con el período anterior y edades similares, separando servicio, red y formato. Comprobar tamaño de muestra y proponer una sola mejora medible."
+    },
+    {
+      "id": "editorial_weekly_review_20270331",
+      "due_date": "2027-03-31",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270407",
+      "due_date": "2027-04-07",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270414",
+      "due_date": "2027-04-14",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_results_review_20270421",
+      "due_date": "2027-04-21",
+      "title": "Evaluar alcance y conversión de las últimas cuatro semanas",
+      "instructions": "Comparar alcance, visitas, consultas atribuibles y contactos útiles con el período anterior y edades similares, separando servicio, red y formato. Comprobar tamaño de muestra y proponer una sola mejora medible."
+    },
+    {
+      "id": "editorial_weekly_review_20270428",
+      "due_date": "2027-04-28",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270505",
+      "due_date": "2027-05-05",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270512",
+      "due_date": "2027-05-12",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_results_review_20270519",
+      "due_date": "2027-05-19",
+      "title": "Evaluar alcance y conversión de las últimas cuatro semanas",
+      "instructions": "Comparar alcance, visitas, consultas atribuibles y contactos útiles con el período anterior y edades similares, separando servicio, red y formato. Comprobar tamaño de muestra y proponer una sola mejora medible."
+    },
+    {
+      "id": "editorial_weekly_review_20270526",
+      "due_date": "2027-05-26",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    },
+    {
+      "id": "editorial_weekly_review_20270602",
+      "due_date": "2027-06-02",
+      "title": "Revisar publicaciones y contactos de la semana",
+      "instructions": "Revisar publicaciones previstas y realizadas, errores, disponibilidad de profesionales, acceso a WhatsApp y consultas atribuibles. Identificar problemas y llevar el informe a la revisión; no cambiar frecuencia automáticamente."
+    }
+  ]
+}

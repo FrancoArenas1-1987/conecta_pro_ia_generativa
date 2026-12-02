@@ -18,11 +18,13 @@ services:
       INSTAGRAM_PLAN_PATH: /app/output/runs/instagram/catalog/publication_plan.json
       INSTAGRAM_PUBLISH_ASSETS_ROOT: /app/imagenes_ig
       PYTHONUNBUFFERED: "1"
+      EDITORIAL_PUBLIC_ASSETS_ROOT: /app/public-campaigns
     volumes:
       - ./output:/app/output
       - ./imagenes_ig:/app/imagenes_ig
       - ./assets:/app/assets:ro
       - ./logs:/app/logs
+      - ${EDITORIAL_PUBLIC_ASSETS_DIR:-/opt/conectapro-frontend/public/campanas}:/app/public-campaigns
       - ./.env:/app/.env
     network_mode: host
     restart: "no"
